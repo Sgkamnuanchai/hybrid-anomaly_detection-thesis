@@ -1,0 +1,1 @@
+PS C:\Users\CTP\Downloads\logstash-8.17.4\bin> .\logstash.bat -f "C:\Users\CTP\Desktop\Gthesis\logstash.conf"
